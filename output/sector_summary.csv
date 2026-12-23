@@ -1,9 +1,9 @@
-sector,best_model,MASE,MAPE_%,naive_MAPE_%,coverage_%,dec26_vs_dec25_%,dec26_lo_%,dec26_hi_%,nov26_oct27_vs_prior_%
-All retail (excl. motor),sarima,0.31,0.8,3.01,100.0,5.3,3.2,7.3,4.5
-Food,sarima,0.277,1.22,3.69,100.0,3.3,0.1,6.4,3.7
-Department stores,ensemble,0.517,2.82,3.18,100.0,0.7,-5.4,6.8,1.6
-Clothing & footwear,seasonal_naive,0.917,3.33,3.33,94.4,0.0,-7.4,7.4,0.0
-Electrical goods,seasonal_naive,0.691,3.08,3.08,100.0,0.0,-6.3,6.3,0.0
-Pharmacy & cosmetics,sarima,0.654,2.33,5.14,94.4,8.4,3.2,13.5,6.4
-Bars,ensemble,0.495,2.85,3.95,100.0,-0.6,-5.9,4.7,0.0
-Automotive fuel,ensemble,0.773,3.08,4.27,96.3,7.3,-1.2,15.9,4.8
+sector,best_model,MASE,MAPE_%,naive_MAPE_%,coverage_%,heldout_model,heldout_MAPE_%,heldout_naive_MAPE_%,dec26_vs_dec25_%,dec26_lo_%,dec26_hi_%,nov26_oct27_vs_prior_%
+All retail (excl. motor),sarima,0.31,0.8,3.01,100.0,sarima,0.93,3.83,5.3,3.2,7.3,4.5
+Food,sarima,0.277,1.22,3.69,100.0,sarima,1.52,2.76,3.3,0.1,6.4,3.7
+Department stores,ensemble,0.517,2.82,3.18,100.0,seasonal_naive,3.57,3.57,0.7,-5.4,6.8,1.6
+Clothing & footwear,seasonal_naive,0.917,3.33,3.33,94.4,seasonal_naive,4.78,4.78,0.0,-7.4,7.4,0.0
+Electrical goods,seasonal_naive,0.691,3.08,3.08,100.0,seasonal_naive,3.89,3.89,0.0,-6.3,6.3,0.0
+Pharmacy & cosmetics,sarima,0.654,2.33,5.14,94.4,sarima,2.9,6.58,8.4,3.2,13.5,6.4
+Bars,ensemble,0.495,2.85,3.95,100.0,sarima,2.61,3.05,-0.6,-5.9,4.7,0.0
+Automotive fuel,ensemble,0.773,3.08,4.27,96.3,seasonal_naive,7.28,7.28,7.3,-1.2,15.9,4.8

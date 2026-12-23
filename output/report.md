@@ -4,7 +4,9 @@ Real CSO data to **October 2026**, 8 sectors. Training from Jan 2022 (2021 lockd
 
 ## 1. How good is each forecast? (18-month rolling back-test, 1-3 months ahead)
 
-| Sector | Best model | MAPE | Seasonal-naive MAPE | MASE | 95% interval coverage |
+**In-sample selection:** the best model is picked on all 18 origins and scored on the same 18, so these MAPEs flatter the winner a little.
+
+| Sector | Best model | MAPE (in-sample) | Seasonal-naive MAPE | MASE | 95% interval coverage |
 |---|---|---:|---:|---:|---:|
 | All retail (excl. motor) | sarima | 0.8% | 3.01% | 0.31 | 100.0% |
 | Food | sarima | 1.22% | 3.69% | 0.277 | 100.0% |
@@ -14,6 +16,21 @@ Real CSO data to **October 2026**, 8 sectors. Training from Jan 2022 (2021 lockd
 | Pharmacy & cosmetics | sarima | 2.33% | 5.14% | 0.654 | 94.4% |
 | Bars | ensemble | 2.85% | 3.95% | 0.495 | 100.0% |
 | Automotive fuel | ensemble | 3.08% | 4.27% | 0.773 | 96.3% |
+
+### 1b. Held-out check (no selection bias)
+
+Model chosen on the first 12 origins (using only months published before the hold-out starts), then scored on the last 6 origins only.
+
+| Sector | Model chosen on first 12 | Held-out MAPE (last 6) | Seasonal-naive MAPE (last 6) |
+|---|---|---:|---:|
+| All retail (excl. motor) | sarima | 0.93% | 3.83% |
+| Food | sarima | 1.52% | 2.76% |
+| Department stores | seasonal_naive | 3.57% | 3.57% |
+| Clothing & footwear | seasonal_naive | 4.78% | 4.78% |
+| Electrical goods | seasonal_naive | 3.89% | 3.89% |
+| Pharmacy & cosmetics | sarima | 2.9% | 6.58% |
+| Bars | sarima | 2.61% | 3.05% |
+| Automotive fuel | seasonal_naive | 7.28% | 7.28% |
 
 ## 2. Christmas 2026 outlook (December 2026 vs December 2025, value index)
 
