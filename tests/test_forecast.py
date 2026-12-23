@@ -3,7 +3,7 @@ import pandas as pd
 import pytest
 from fetch import parse_jsonstat, load, SECTORS
 from models import seasonal_naive, ets, sarima, ensemble
-from backtest import rolling_backtest, summarise, mase_scale
+from backtest import rolling_backtest, summarise, mase_scale, held_out
 
 
 def synth(n=60, seed=0):
@@ -69,3 +69,29 @@ def test_mase_of_seasonal_naive_on_pure_seasonality_is_zero():
 def test_mase_scale_uses_seasonal_differences():
     y = synth()
     assert mase_scale(y) == pytest.approx(np.mean(np.abs(y.diff(12).dropna())))
+
+
+def test_held_out_selection_never_sees_held_out_period():
+    y = synth()
+    bt = rolling_backtest(y, origins=18, horizon=3, models={"seasonal_naive": seasonal_naive, "ets": ets})
+    ho = held_out(bt, n_select=12)
+    assert ho["n_select_origins"] == 12 and ho["n_test_origins"] == 6
+    assert ho["n_test"] == 6 * 3
+    assert ho["chosen"] in {"seasonal_naive", "ets"}
+
+
+def test_held_out_ignores_held_out_errors_when_choosing():
+    # model "a" is perfect on early origins and terrible later; "b" the reverse.
+    origins = pd.date_range("2024-01-01", periods=18, freq="MS")
+    rows = []
+    for i, o in enumerate(origins):
+        t = o + pd.offsets.MonthBegin(1)
+        for m, err in (("a", 0.0 if i < 12 else 50.0), ("b", 5.0 if i < 12 else 0.0),
+                       ("seasonal_naive", 10.0)):
+            rows.append({"origin": o, "target": t, "h": 1, "model": m, "actual": 100.0,
+                         "forecast": 100 + err, "abs_err": err, "ape": err,
+                         "scaled_err": err, "inside": True})
+    ho = held_out(pd.DataFrame(rows), n_select=12)
+    assert ho["chosen"] == "a"
+    assert ho["MAPE"] == pytest.approx(50.0)
+    assert ho["naive_MAPE"] == pytest.approx(10.0)

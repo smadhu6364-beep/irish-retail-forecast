@@ -39,3 +39,26 @@ def summarise(bt: pd.DataFrame) -> pd.DataFrame:
               .assign(coverage=lambda d: (d.coverage * 100).round(1), MASE=lambda d: d.MASE.round(3),
                       MAPE=lambda d: d.MAPE.round(2))
               .sort_values("MASE"))
+
+
+def held_out(bt: pd.DataFrame, n_select: int = 12, benchmark: str = "seasonal_naive") -> dict:
+    """Pick the model on the earlier origins, score it only on the later ones.
+
+    The full back-test picks the winner and reports its error on the same 18
+    origins, which flatters the winner (selection bias). Here:
+      - selection set: the first `n_select` origins, and only forecasts whose
+        target month was already published by the first held-out origin
+        (so nothing from the held-out period leaks into the choice);
+      - held-out set: the remaining origins (default last 6), scored as normal.
+    """
+    origins = sorted(bt["origin"].unique())
+    cut = origins[n_select]                       # first held-out origin
+    sel = bt[(bt["origin"] < cut) & (bt["target"] <= cut)]
+    test = bt[bt["origin"] >= cut]
+    chosen = summarise(sel).index[0]
+    hs = summarise(test)
+    return {"chosen": chosen, "MAPE": float(hs.loc[chosen, "MAPE"]),
+            "MASE": float(hs.loc[chosen, "MASE"]),
+            "naive_MAPE": float(hs.loc[benchmark, "MAPE"]),
+            "n_select_origins": int(sel["origin"].nunique()),
+            "n_test_origins": int(test["origin"].nunique()), "n_test": int(len(test[test.model == chosen]))}

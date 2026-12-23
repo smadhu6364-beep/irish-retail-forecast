@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from fetch import load, SECTORS
 from models import MODELS
-from backtest import rolling_backtest, summarise
+from backtest import rolling_backtest, summarise, held_out
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "output"
@@ -33,6 +33,7 @@ def main():
         bts.append(bt)
         s = summarise(bt)
         best = s.index[0]
+        ho = held_out(bt)
         fc = MODELS[best](y, H)
         fc["sector"], fc["model"] = name, best
         fcs.append(fc)
@@ -52,6 +53,8 @@ def main():
                      "MASE": s.loc[best, "MASE"], "MAPE_%": s.loc[best, "MAPE"],
                      "naive_MAPE_%": s.loc["seasonal_naive", "MAPE"],
                      "coverage_%": s.loc[best, "coverage"],
+                     "heldout_model": ho["chosen"], "heldout_MAPE_%": round(ho["MAPE"], 2),
+                     "heldout_naive_MAPE_%": round(ho["naive_MAPE"], 2),
                      "dec26_vs_dec25_%": round((dec26.point / dec25 - 1) * 100, 1),
                      "dec26_lo_%": round((dec26.lo / dec25 - 1) * 100, 1),
                      "dec26_hi_%": round((dec26.hi / dec25 - 1) * 100, 1),
@@ -86,9 +89,17 @@ def main():
     L = ["# Irish retail sales forecast (CSO RSM08)", "",
          f"Real CSO data to **{last:%B %Y}**, 8 sectors. Training from Jan 2022 (2021 lockdown months excluded).", "",
          "## 1. How good is each forecast? (18-month rolling back-test, 1-3 months ahead)", "",
-         "| Sector | Best model | MAPE | Seasonal-naive MAPE | MASE | 95% interval coverage |", "|---|---|---:|---:|---:|---:|"]
+         "**In-sample selection:** the best model is picked on all 18 origins and scored on the same 18, "
+         "so these MAPEs flatter the winner a little.", "",
+         "| Sector | Best model | MAPE (in-sample) | Seasonal-naive MAPE | MASE | 95% interval coverage |", "|---|---|---:|---:|---:|---:|"]
     for _, r in summ.iterrows():
         L.append(f"| {r.sector} | {r.best_model} | {r['MAPE_%']}% | {r['naive_MAPE_%']}% | {r.MASE} | {r['coverage_%']}% |")
+    L += ["", "### 1b. Held-out check (no selection bias)", "",
+          "Model chosen on the first 12 origins (using only months published before the hold-out starts), "
+          "then scored on the last 6 origins only.", "",
+          "| Sector | Model chosen on first 12 | Held-out MAPE (last 6) | Seasonal-naive MAPE (last 6) |", "|---|---|---:|---:|"]
+    for _, r in summ.iterrows():
+        L.append(f"| {r.sector} | {r.heldout_model} | {r['heldout_MAPE_%']}% | {r['heldout_naive_MAPE_%']}% |")
     L += ["", "## 2. Christmas 2026 outlook (December 2026 vs December 2025, value index)", "",
           "| Sector | Forecast change | Calibrated 95% range* | Next 12 months vs last 12 |", "|---|---:|---|---:|"]
     for _, r in best_all.iterrows():
