@@ -1,0 +1,561 @@
+month,sector_code,sector,index
+2021-01-01,4719,Department stores,51.1
+2021-02-01,4719,Department stores,68.3
+2021-03-01,4719,Department stores,65.6
+2021-04-01,4719,Department stores,61.7
+2021-05-01,4719,Department stores,94.8
+2021-06-01,4719,Department stores,125.6
+2021-07-01,4719,Department stores,99.6
+2021-08-01,4719,Department stores,108.4
+2021-09-01,4719,Department stores,103.7
+2021-10-01,4719,Department stores,99.6
+2021-11-01,4719,Department stores,119.5
+2021-12-01,4719,Department stores,182.8
+2022-01-01,4719,Department stores,97.1
+2022-02-01,4719,Department stores,108.8
+2022-03-01,4719,Department stores,113.5
+2022-04-01,4719,Department stores,177.2
+2022-05-01,4719,Department stores,120.0
+2022-06-01,4719,Department stores,128.9
+2022-07-01,4719,Department stores,107.1
+2022-08-01,4719,Department stores,114.4
+2022-09-01,4719,Department stores,112.7
+2022-10-01,4719,Department stores,107.7
+2022-11-01,4719,Department stores,131.0
+2022-12-01,4719,Department stores,200.9
+2023-01-01,4719,Department stores,92.8
+2023-02-01,4719,Department stores,115.1
+2023-03-01,4719,Department stores,117.0
+2023-04-01,4719,Department stores,194.2
+2023-05-01,4719,Department stores,123.2
+2023-06-01,4719,Department stores,128.0
+2023-07-01,4719,Department stores,97.0
+2023-08-01,4719,Department stores,117.6
+2023-09-01,4719,Department stores,104.8
+2023-10-01,4719,Department stores,98.1
+2023-11-01,4719,Department stores,113.4
+2023-12-01,4719,Department stores,188.5
+2024-01-01,4719,Department stores,83.5
+2024-02-01,4719,Department stores,98.6
+2024-03-01,4719,Department stores,108.1
+2024-04-01,4719,Department stores,176.6
+2024-05-01,4719,Department stores,117.2
+2024-06-01,4719,Department stores,118.7
+2024-07-01,4719,Department stores,97.5
+2024-08-01,4719,Department stores,115.8
+2024-09-01,4719,Department stores,108.3
+2024-10-01,4719,Department stores,100.1
+2024-11-01,4719,Department stores,120.6
+2024-12-01,4719,Department stores,195.9
+2025-01-01,4719,Department stores,77.7
+2025-02-01,4719,Department stores,101.9
+2025-03-01,4719,Department stores,109.0
+2025-04-01,4719,Department stores,178.0
+2025-05-01,4719,Department stores,111.7
+2025-06-01,4719,Department stores,120.9
+2025-07-01,4719,Department stores,93.5
+2025-08-01,4719,Department stores,105.2
+2025-09-01,4719,Department stores,109.5
+2025-10-01,4719,Department stores,102.3
+2025-11-01,4719,Department stores,120.8
+2025-12-01,4719,Department stores,201.3
+2026-01-01,4719,Department stores,81.4
+2026-02-01,4719,Department stores,102.0
+2026-03-01,4719,Department stores,114.0
+2026-04-01,4719,Department stores,177.0
+2026-05-01,4719,Department stores,114.6
+2026-06-01,4719,Department stores,123.8
+2026-07-01,4719,Department stores,96.0
+2026-08-01,4719,Department stores,114.5
+2026-09-01,4719,Department stores,115.2
+2026-10-01,4719,Department stores,104.5
+2021-01-01,4730,Automotive fuel,63.0
+2021-02-01,4730,Automotive fuel,72.7
+2021-03-01,4730,Automotive fuel,83.4
+2021-04-01,4730,Automotive fuel,90.7
+2021-05-01,4730,Automotive fuel,100.2
+2021-06-01,4730,Automotive fuel,110.0
+2021-07-01,4730,Automotive fuel,109.0
+2021-08-01,4730,Automotive fuel,110.9
+2021-09-01,4730,Automotive fuel,112.2
+2021-10-01,4730,Automotive fuel,114.1
+2021-11-01,4730,Automotive fuel,115.5
+2021-12-01,4730,Automotive fuel,113.6
+2022-01-01,4730,Automotive fuel,98.2
+2022-02-01,4730,Automotive fuel,109.8
+2022-03-01,4730,Automotive fuel,116.8
+2022-04-01,4730,Automotive fuel,123.8
+2022-05-01,4730,Automotive fuel,127.1
+2022-06-01,4730,Automotive fuel,139.8
+2022-07-01,4730,Automotive fuel,134.7
+2022-08-01,4730,Automotive fuel,129.0
+2022-09-01,4730,Automotive fuel,134.5
+2022-10-01,4730,Automotive fuel,135.3
+2022-11-01,4730,Automotive fuel,135.3
+2022-12-01,4730,Automotive fuel,123.6
+2023-01-01,4730,Automotive fuel,107.5
+2023-02-01,4730,Automotive fuel,116.3
+2023-03-01,4730,Automotive fuel,113.7
+2023-04-01,4730,Automotive fuel,119.2
+2023-05-01,4730,Automotive fuel,118.9
+2023-06-01,4730,Automotive fuel,118.6
+2023-07-01,4730,Automotive fuel,117.4
+2023-08-01,4730,Automotive fuel,125.6
+2023-09-01,4730,Automotive fuel,132.9
+2023-10-01,4730,Automotive fuel,134.8
+2023-11-01,4730,Automotive fuel,132.6
+2023-12-01,4730,Automotive fuel,131.5
+2024-01-01,4730,Automotive fuel,108.8
+2024-02-01,4730,Automotive fuel,119.3
+2024-03-01,4730,Automotive fuel,121.7
+2024-04-01,4730,Automotive fuel,124.0
+2024-05-01,4730,Automotive fuel,130.0
+2024-06-01,4730,Automotive fuel,128.6
+2024-07-01,4730,Automotive fuel,123.8
+2024-08-01,4730,Automotive fuel,126.6
+2024-09-01,4730,Automotive fuel,127.3
+2024-10-01,4730,Automotive fuel,127.6
+2024-11-01,4730,Automotive fuel,129.6
+2024-12-01,4730,Automotive fuel,128.6
+2025-01-01,4730,Automotive fuel,107.5
+2025-02-01,4730,Automotive fuel,121.9
+2025-03-01,4730,Automotive fuel,120.1
+2025-04-01,4730,Automotive fuel,123.3
+2025-05-01,4730,Automotive fuel,127.3
+2025-06-01,4730,Automotive fuel,123.6
+2025-07-01,4730,Automotive fuel,125.4
+2025-08-01,4730,Automotive fuel,125.4
+2025-09-01,4730,Automotive fuel,125.2
+2025-10-01,4730,Automotive fuel,132.1
+2025-11-01,4730,Automotive fuel,135.0
+2025-12-01,4730,Automotive fuel,129.2
+2026-01-01,4730,Automotive fuel,111.6
+2026-02-01,4730,Automotive fuel,120.6
+2026-03-01,4730,Automotive fuel,132.8
+2026-04-01,4730,Automotive fuel,136.5
+2026-05-01,4730,Automotive fuel,135.7
+2026-06-01,4730,Automotive fuel,130.1
+2026-07-01,4730,Automotive fuel,135.1
+2026-08-01,4730,Automotive fuel,132.1
+2026-09-01,4730,Automotive fuel,139.2
+2026-10-01,4730,Automotive fuel,149.5
+2021-01-01,5630,Bars,27.4
+2021-02-01,5630,Bars,26.1
+2021-03-01,5630,Bars,32.3
+2021-04-01,5630,Bars,32.9
+2021-05-01,5630,Bars,33.3
+2021-06-01,5630,Bars,72.1
+2021-07-01,5630,Bars,106.6
+2021-08-01,5630,Bars,154.3
+2021-09-01,5630,Bars,168.4
+2021-10-01,5630,Bars,180.7
+2021-11-01,5630,Bars,188.0
+2021-12-01,5630,Bars,167.8
+2022-01-01,5630,Bars,83.5
+2022-02-01,5630,Bars,219.4
+2022-03-01,5630,Bars,277.2
+2022-04-01,5630,Bars,190.8
+2022-05-01,5630,Bars,289.6
+2022-06-01,5630,Bars,120.7
+2022-07-01,5630,Bars,164.2
+2022-08-01,5630,Bars,200.9
+2022-09-01,5630,Bars,188.1
+2022-10-01,5630,Bars,202.0
+2022-11-01,5630,Bars,234.4
+2022-12-01,5630,Bars,279.2
+2023-01-01,5630,Bars,118.3
+2023-02-01,5630,Bars,262.1
+2023-03-01,5630,Bars,301.0
+2023-04-01,5630,Bars,199.6
+2023-05-01,5630,Bars,311.6
+2023-06-01,5630,Bars,131.4
+2023-07-01,5630,Bars,170.5
+2023-08-01,5630,Bars,199.3
+2023-09-01,5630,Bars,201.1
+2023-10-01,5630,Bars,217.0
+2023-11-01,5630,Bars,237.0
+2023-12-01,5630,Bars,306.2
+2024-01-01,5630,Bars,115.6
+2024-02-01,5630,Bars,270.1
+2024-03-01,5630,Bars,325.6
+2024-04-01,5630,Bars,186.9
+2024-05-01,5630,Bars,344.4
+2024-06-01,5630,Bars,138.1
+2024-07-01,5630,Bars,153.1
+2024-08-01,5630,Bars,193.1
+2024-09-01,5630,Bars,195.6
+2024-10-01,5630,Bars,203.9
+2024-11-01,5630,Bars,235.0
+2024-12-01,5630,Bars,312.2
+2025-01-01,5630,Bars,114.7
+2025-02-01,5630,Bars,266.9
+2025-03-01,5630,Bars,292.2
+2025-04-01,5630,Bars,193.9
+2025-05-01,5630,Bars,335.9
+2025-06-01,5630,Bars,134.5
+2025-07-01,5630,Bars,164.0
+2025-08-01,5630,Bars,206.4
+2025-09-01,5630,Bars,204.1
+2025-10-01,5630,Bars,206.3
+2025-11-01,5630,Bars,247.0
+2025-12-01,5630,Bars,321.2
+2026-01-01,5630,Bars,121.1
+2026-02-01,5630,Bars,287.8
+2026-03-01,5630,Bars,303.1
+2026-04-01,5630,Bars,195.8
+2026-05-01,5630,Bars,347.1
+2026-06-01,5630,Bars,137.8
+2026-07-01,5630,Bars,175.1
+2026-08-01,5630,Bars,213.9
+2026-09-01,5630,Bars,204.7
+2026-10-01,5630,Bars,211.4
+2021-01-01,X1320,All retail (excl. motor),70.3
+2021-02-01,X1320,All retail (excl. motor),78.2
+2021-03-01,X1320,All retail (excl. motor),80.0
+2021-04-01,X1320,All retail (excl. motor),80.0
+2021-05-01,X1320,All retail (excl. motor),92.4
+2021-06-01,X1320,All retail (excl. motor),105.4
+2021-07-01,X1320,All retail (excl. motor),96.6
+2021-08-01,X1320,All retail (excl. motor),98.7
+2021-09-01,X1320,All retail (excl. motor),102.3
+2021-10-01,X1320,All retail (excl. motor),108.6
+2021-11-01,X1320,All retail (excl. motor),127.8
+2021-12-01,X1320,All retail (excl. motor),150.1
+2022-01-01,X1320,All retail (excl. motor),90.6
+2022-02-01,X1320,All retail (excl. motor),103.1
+2022-03-01,X1320,All retail (excl. motor),108.7
+2022-04-01,X1320,All retail (excl. motor),106.0
+2022-05-01,X1320,All retail (excl. motor),114.4
+2022-06-01,X1320,All retail (excl. motor),118.4
+2022-07-01,X1320,All retail (excl. motor),106.7
+2022-08-01,X1320,All retail (excl. motor),110.0
+2022-09-01,X1320,All retail (excl. motor),110.6
+2022-10-01,X1320,All retail (excl. motor),113.1
+2022-11-01,X1320,All retail (excl. motor),135.9
+2022-12-01,X1320,All retail (excl. motor),168.9
+2023-01-01,X1320,All retail (excl. motor),100.3
+2023-02-01,X1320,All retail (excl. motor),114.1
+2023-03-01,X1320,All retail (excl. motor),113.7
+2023-04-01,X1320,All retail (excl. motor),112.7
+2023-05-01,X1320,All retail (excl. motor),122.2
+2023-06-01,X1320,All retail (excl. motor),122.7
+2023-07-01,X1320,All retail (excl. motor),107.7
+2023-08-01,X1320,All retail (excl. motor),115.3
+2023-09-01,X1320,All retail (excl. motor),114.2
+2023-10-01,X1320,All retail (excl. motor),114.7
+2023-11-01,X1320,All retail (excl. motor),140.6
+2023-12-01,X1320,All retail (excl. motor),175.3
+2024-01-01,X1320,All retail (excl. motor),101.0
+2024-02-01,X1320,All retail (excl. motor),114.8
+2024-03-01,X1320,All retail (excl. motor),117.1
+2024-04-01,X1320,All retail (excl. motor),112.0
+2024-05-01,X1320,All retail (excl. motor),124.0
+2024-06-01,X1320,All retail (excl. motor),121.8
+2024-07-01,X1320,All retail (excl. motor),108.7
+2024-08-01,X1320,All retail (excl. motor),113.6
+2024-09-01,X1320,All retail (excl. motor),114.1
+2024-10-01,X1320,All retail (excl. motor),114.4
+2024-11-01,X1320,All retail (excl. motor),141.3
+2024-12-01,X1320,All retail (excl. motor),178.0
+2025-01-01,X1320,All retail (excl. motor),99.5
+2025-02-01,X1320,All retail (excl. motor),116.8
+2025-03-01,X1320,All retail (excl. motor),117.2
+2025-04-01,X1320,All retail (excl. motor),114.9
+2025-05-01,X1320,All retail (excl. motor),125.9
+2025-06-01,X1320,All retail (excl. motor),126.2
+2025-07-01,X1320,All retail (excl. motor),112.1
+2025-08-01,X1320,All retail (excl. motor),116.8
+2025-09-01,X1320,All retail (excl. motor),117.9
+2025-10-01,X1320,All retail (excl. motor),117.4
+2025-11-01,X1320,All retail (excl. motor),144.6
+2025-12-01,X1320,All retail (excl. motor),180.1
+2026-01-01,X1320,All retail (excl. motor),103.1
+2026-02-01,X1320,All retail (excl. motor),119.4
+2026-03-01,X1320,All retail (excl. motor),122.8
+2026-04-01,X1320,All retail (excl. motor),117.3
+2026-05-01,X1320,All retail (excl. motor),129.9
+2026-06-01,X1320,All retail (excl. motor),130.4
+2026-07-01,X1320,All retail (excl. motor),118.1
+2026-08-01,X1320,All retail (excl. motor),121.8
+2026-09-01,X1320,All retail (excl. motor),122.9
+2026-10-01,X1320,All retail (excl. motor),124.6
+2021-01-01,X1340,Food,96.8
+2021-02-01,X1340,Food,101.0
+2021-03-01,X1340,Food,101.1
+2021-04-01,X1340,Food,102.2
+2021-05-01,X1340,Food,100.9
+2021-06-01,X1340,Food,96.2
+2021-07-01,X1340,Food,101.1
+2021-08-01,X1340,Food,94.5
+2021-09-01,X1340,Food,93.5
+2021-10-01,X1340,Food,96.8
+2021-11-01,X1340,Food,100.0
+2021-12-01,X1340,Food,114.4
+2022-01-01,X1340,Food,91.7
+2022-02-01,X1340,Food,94.6
+2022-03-01,X1340,Food,96.5
+2022-04-01,X1340,Food,99.2
+2022-05-01,X1340,Food,98.4
+2022-06-01,X1340,Food,96.8
+2022-07-01,X1340,Food,100.9
+2022-08-01,X1340,Food,101.0
+2022-09-01,X1340,Food,96.4
+2022-10-01,X1340,Food,102.5
+2022-11-01,X1340,Food,109.1
+2022-12-01,X1340,Food,125.3
+2023-01-01,X1340,Food,98.6
+2023-02-01,X1340,Food,105.0
+2023-03-01,X1340,Food,106.0
+2023-04-01,X1340,Food,107.8
+2023-05-01,X1340,Food,109.5
+2023-06-01,X1340,Food,107.9
+2023-07-01,X1340,Food,104.5
+2023-08-01,X1340,Food,106.8
+2023-09-01,X1340,Food,104.1
+2023-10-01,X1340,Food,109.7
+2023-11-01,X1340,Food,115.6
+2023-12-01,X1340,Food,132.7
+2024-01-01,X1340,Food,102.9
+2024-02-01,X1340,Food,109.3
+2024-03-01,X1340,Food,112.1
+2024-04-01,X1340,Food,109.3
+2024-05-01,X1340,Food,112.9
+2024-06-01,X1340,Food,106.9
+2024-07-01,X1340,Food,106.5
+2024-08-01,X1340,Food,106.6
+2024-09-01,X1340,Food,103.0
+2024-10-01,X1340,Food,108.5
+2024-11-01,X1340,Food,119.2
+2024-12-01,X1340,Food,137.9
+2025-01-01,X1340,Food,104.9
+2025-02-01,X1340,Food,112.7
+2025-03-01,X1340,Food,115.8
+2025-04-01,X1340,Food,116.9
+2025-05-01,X1340,Food,117.2
+2025-06-01,X1340,Food,112.8
+2025-07-01,X1340,Food,112.2
+2025-08-01,X1340,Food,112.7
+2025-09-01,X1340,Food,107.5
+2025-10-01,X1340,Food,113.7
+2025-11-01,X1340,Food,123.7
+2025-12-01,X1340,Food,143.3
+2026-01-01,X1340,Food,107.9
+2026-02-01,X1340,Food,116.3
+2026-03-01,X1340,Food,121.2
+2026-04-01,X1340,Food,116.8
+2026-05-01,X1340,Food,118.9
+2026-06-01,X1340,Food,116.6
+2026-07-01,X1340,Food,117.7
+2026-08-01,X1340,Food,115.5
+2026-09-01,X1340,Food,110.7
+2026-10-01,X1340,Food,118.3
+2021-01-01,X1380,Electrical goods,103.7
+2021-02-01,X1380,Electrical goods,106.6
+2021-03-01,X1380,Electrical goods,95.3
+2021-04-01,X1380,Electrical goods,83.2
+2021-05-01,X1380,Electrical goods,77.8
+2021-06-01,X1380,Electrical goods,80.8
+2021-07-01,X1380,Electrical goods,75.0
+2021-08-01,X1380,Electrical goods,89.0
+2021-09-01,X1380,Electrical goods,99.7
+2021-10-01,X1380,Electrical goods,94.4
+2021-11-01,X1380,Electrical goods,149.4
+2021-12-01,X1380,Electrical goods,140.9
+2022-01-01,X1380,Electrical goods,102.3
+2022-02-01,X1380,Electrical goods,99.8
+2022-03-01,X1380,Electrical goods,86.2
+2022-04-01,X1380,Electrical goods,82.6
+2022-05-01,X1380,Electrical goods,86.0
+2022-06-01,X1380,Electrical goods,81.0
+2022-07-01,X1380,Electrical goods,73.0
+2022-08-01,X1380,Electrical goods,89.4
+2022-09-01,X1380,Electrical goods,101.5
+2022-10-01,X1380,Electrical goods,98.1
+2022-11-01,X1380,Electrical goods,153.5
+2022-12-01,X1380,Electrical goods,152.9
+2023-01-01,X1380,Electrical goods,105.5
+2023-02-01,X1380,Electrical goods,98.6
+2023-03-01,X1380,Electrical goods,89.3
+2023-04-01,X1380,Electrical goods,80.2
+2023-05-01,X1380,Electrical goods,88.7
+2023-06-01,X1380,Electrical goods,77.2
+2023-07-01,X1380,Electrical goods,73.7
+2023-08-01,X1380,Electrical goods,94.4
+2023-09-01,X1380,Electrical goods,106.4
+2023-10-01,X1380,Electrical goods,109.9
+2023-11-01,X1380,Electrical goods,144.7
+2023-12-01,X1380,Electrical goods,154.9
+2024-01-01,X1380,Electrical goods,112.8
+2024-02-01,X1380,Electrical goods,111.9
+2024-03-01,X1380,Electrical goods,91.8
+2024-04-01,X1380,Electrical goods,82.7
+2024-05-01,X1380,Electrical goods,84.2
+2024-06-01,X1380,Electrical goods,84.5
+2024-07-01,X1380,Electrical goods,68.3
+2024-08-01,X1380,Electrical goods,87.2
+2024-09-01,X1380,Electrical goods,109.4
+2024-10-01,X1380,Electrical goods,104.9
+2024-11-01,X1380,Electrical goods,144.3
+2024-12-01,X1380,Electrical goods,157.8
+2025-01-01,X1380,Electrical goods,101.7
+2025-02-01,X1380,Electrical goods,105.1
+2025-03-01,X1380,Electrical goods,90.3
+2025-04-01,X1380,Electrical goods,79.9
+2025-05-01,X1380,Electrical goods,80.5
+2025-06-01,X1380,Electrical goods,86.8
+2025-07-01,X1380,Electrical goods,69.0
+2025-08-01,X1380,Electrical goods,88.8
+2025-09-01,X1380,Electrical goods,113.3
+2025-10-01,X1380,Electrical goods,107.4
+2025-11-01,X1380,Electrical goods,144.3
+2025-12-01,X1380,Electrical goods,165.0
+2026-01-01,X1380,Electrical goods,103.0
+2026-02-01,X1380,Electrical goods,103.9
+2026-03-01,X1380,Electrical goods,98.3
+2026-04-01,X1380,Electrical goods,82.8
+2026-05-01,X1380,Electrical goods,82.3
+2026-06-01,X1380,Electrical goods,89.7
+2026-07-01,X1380,Electrical goods,73.4
+2026-08-01,X1380,Electrical goods,91.4
+2026-09-01,X1380,Electrical goods,117.9
+2026-10-01,X1380,Electrical goods,112.3
+2021-01-01,X1390,Clothing & footwear,20.9
+2021-02-01,X1390,Clothing & footwear,21.6
+2021-03-01,X1390,Clothing & footwear,21.5
+2021-04-01,X1390,Clothing & footwear,22.9
+2021-05-01,X1390,Clothing & footwear,132.1
+2021-06-01,X1390,Clothing & footwear,148.2
+2021-07-01,X1390,Clothing & footwear,116.8
+2021-08-01,X1390,Clothing & footwear,121.1
+2021-09-01,X1390,Clothing & footwear,114.3
+2021-10-01,X1390,Clothing & footwear,122.9
+2021-11-01,X1390,Clothing & footwear,151.0
+2021-12-01,X1390,Clothing & footwear,188.5
+2022-01-01,X1390,Clothing & footwear,93.4
+2022-02-01,X1390,Clothing & footwear,100.9
+2022-03-01,X1390,Clothing & footwear,88.5
+2022-04-01,X1390,Clothing & footwear,107.0
+2022-05-01,X1390,Clothing & footwear,148.4
+2022-06-01,X1390,Clothing & footwear,155.0
+2022-07-01,X1390,Clothing & footwear,124.4
+2022-08-01,X1390,Clothing & footwear,126.0
+2022-09-01,X1390,Clothing & footwear,112.2
+2022-10-01,X1390,Clothing & footwear,131.3
+2022-11-01,X1390,Clothing & footwear,171.9
+2022-12-01,X1390,Clothing & footwear,214.0
+2023-01-01,X1390,Clothing & footwear,107.0
+2023-02-01,X1390,Clothing & footwear,114.3
+2023-03-01,X1390,Clothing & footwear,95.1
+2023-04-01,X1390,Clothing & footwear,109.4
+2023-05-01,X1390,Clothing & footwear,155.7
+2023-06-01,X1390,Clothing & footwear,160.2
+2023-07-01,X1390,Clothing & footwear,129.1
+2023-08-01,X1390,Clothing & footwear,133.6
+2023-09-01,X1390,Clothing & footwear,116.7
+2023-10-01,X1390,Clothing & footwear,127.1
+2023-11-01,X1390,Clothing & footwear,169.1
+2023-12-01,X1390,Clothing & footwear,212.4
+2024-01-01,X1390,Clothing & footwear,113.5
+2024-02-01,X1390,Clothing & footwear,118.4
+2024-03-01,X1390,Clothing & footwear,94.1
+2024-04-01,X1390,Clothing & footwear,105.6
+2024-05-01,X1390,Clothing & footwear,153.3
+2024-06-01,X1390,Clothing & footwear,143.1
+2024-07-01,X1390,Clothing & footwear,125.8
+2024-08-01,X1390,Clothing & footwear,128.9
+2024-09-01,X1390,Clothing & footwear,118.9
+2024-10-01,X1390,Clothing & footwear,132.2
+2024-11-01,X1390,Clothing & footwear,163.3
+2024-12-01,X1390,Clothing & footwear,216.7
+2025-01-01,X1390,Clothing & footwear,107.2
+2025-02-01,X1390,Clothing & footwear,119.5
+2025-03-01,X1390,Clothing & footwear,95.0
+2025-04-01,X1390,Clothing & footwear,111.8
+2025-05-01,X1390,Clothing & footwear,155.7
+2025-06-01,X1390,Clothing & footwear,143.6
+2025-07-01,X1390,Clothing & footwear,126.8
+2025-08-01,X1390,Clothing & footwear,127.8
+2025-09-01,X1390,Clothing & footwear,123.4
+2025-10-01,X1390,Clothing & footwear,131.1
+2025-11-01,X1390,Clothing & footwear,160.3
+2025-12-01,X1390,Clothing & footwear,221.8
+2026-01-01,X1390,Clothing & footwear,116.5
+2026-02-01,X1390,Clothing & footwear,123.1
+2026-03-01,X1390,Clothing & footwear,99.3
+2026-04-01,X1390,Clothing & footwear,107.6
+2026-05-01,X1390,Clothing & footwear,152.2
+2026-06-01,X1390,Clothing & footwear,155.0
+2026-07-01,X1390,Clothing & footwear,133.8
+2026-08-01,X1390,Clothing & footwear,136.3
+2026-09-01,X1390,Clothing & footwear,120.0
+2026-10-01,X1390,Clothing & footwear,137.7
+2021-01-01,X1430,Pharmacy & cosmetics,71.2
+2021-02-01,X1430,Pharmacy & cosmetics,81.0
+2021-03-01,X1430,Pharmacy & cosmetics,78.0
+2021-04-01,X1430,Pharmacy & cosmetics,69.0
+2021-05-01,X1430,Pharmacy & cosmetics,81.8
+2021-06-01,X1430,Pharmacy & cosmetics,106.2
+2021-07-01,X1430,Pharmacy & cosmetics,94.5
+2021-08-01,X1430,Pharmacy & cosmetics,91.6
+2021-09-01,X1430,Pharmacy & cosmetics,90.3
+2021-10-01,X1430,Pharmacy & cosmetics,103.4
+2021-11-01,X1430,Pharmacy & cosmetics,127.5
+2021-12-01,X1430,Pharmacy & cosmetics,189.4
+2022-01-01,X1430,Pharmacy & cosmetics,82.5
+2022-02-01,X1430,Pharmacy & cosmetics,88.0
+2022-03-01,X1430,Pharmacy & cosmetics,84.8
+2022-04-01,X1430,Pharmacy & cosmetics,75.6
+2022-05-01,X1430,Pharmacy & cosmetics,90.1
+2022-06-01,X1430,Pharmacy & cosmetics,112.7
+2022-07-01,X1430,Pharmacy & cosmetics,100.5
+2022-08-01,X1430,Pharmacy & cosmetics,95.1
+2022-09-01,X1430,Pharmacy & cosmetics,90.4
+2022-10-01,X1430,Pharmacy & cosmetics,105.7
+2022-11-01,X1430,Pharmacy & cosmetics,127.9
+2022-12-01,X1430,Pharmacy & cosmetics,192.0
+2023-01-01,X1430,Pharmacy & cosmetics,88.3
+2023-02-01,X1430,Pharmacy & cosmetics,92.8
+2023-03-01,X1430,Pharmacy & cosmetics,90.9
+2023-04-01,X1430,Pharmacy & cosmetics,89.6
+2023-05-01,X1430,Pharmacy & cosmetics,97.7
+2023-06-01,X1430,Pharmacy & cosmetics,119.9
+2023-07-01,X1430,Pharmacy & cosmetics,102.3
+2023-08-01,X1430,Pharmacy & cosmetics,106.9
+2023-09-01,X1430,Pharmacy & cosmetics,96.3
+2023-10-01,X1430,Pharmacy & cosmetics,107.9
+2023-11-01,X1430,Pharmacy & cosmetics,132.8
+2023-12-01,X1430,Pharmacy & cosmetics,201.4
+2024-01-01,X1430,Pharmacy & cosmetics,88.5
+2024-02-01,X1430,Pharmacy & cosmetics,93.8
+2024-03-01,X1430,Pharmacy & cosmetics,92.5
+2024-04-01,X1430,Pharmacy & cosmetics,87.7
+2024-05-01,X1430,Pharmacy & cosmetics,98.8
+2024-06-01,X1430,Pharmacy & cosmetics,122.6
+2024-07-01,X1430,Pharmacy & cosmetics,106.0
+2024-08-01,X1430,Pharmacy & cosmetics,108.7
+2024-09-01,X1430,Pharmacy & cosmetics,97.6
+2024-10-01,X1430,Pharmacy & cosmetics,108.4
+2024-11-01,X1430,Pharmacy & cosmetics,132.6
+2024-12-01,X1430,Pharmacy & cosmetics,197.0
+2025-01-01,X1430,Pharmacy & cosmetics,88.2
+2025-02-01,X1430,Pharmacy & cosmetics,98.4
+2025-03-01,X1430,Pharmacy & cosmetics,95.9
+2025-04-01,X1430,Pharmacy & cosmetics,92.1
+2025-05-01,X1430,Pharmacy & cosmetics,105.7
+2025-06-01,X1430,Pharmacy & cosmetics,123.4
+2025-07-01,X1430,Pharmacy & cosmetics,109.8
+2025-08-01,X1430,Pharmacy & cosmetics,112.6
+2025-09-01,X1430,Pharmacy & cosmetics,101.2
+2025-10-01,X1430,Pharmacy & cosmetics,113.7
+2025-11-01,X1430,Pharmacy & cosmetics,141.1
+2025-12-01,X1430,Pharmacy & cosmetics,200.6
+2026-01-01,X1430,Pharmacy & cosmetics,97.1
+2026-02-01,X1430,Pharmacy & cosmetics,102.2
+2026-03-01,X1430,Pharmacy & cosmetics,99.0
+2026-04-01,X1430,Pharmacy & cosmetics,103.4
+2026-05-01,X1430,Pharmacy & cosmetics,111.8
+2026-06-01,X1430,Pharmacy & cosmetics,129.4
+2026-07-01,X1430,Pharmacy & cosmetics,122.0
+2026-08-01,X1430,Pharmacy & cosmetics,118.6
+2026-09-01,X1430,Pharmacy & cosmetics,106.1
+2026-10-01,X1430,Pharmacy & cosmetics,124.5
